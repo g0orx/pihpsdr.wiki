@@ -21,7 +21,7 @@ Create /etc/udev/rules.d/90-gpio.rules with:
 
 <pre>KERNEL=="gpio*", OWNER="root", GROUP="gpio", MODE="660"</pre>
 
-# Disable SPI interface ===
+# Disable SPI interface
 
 Edit /boot/firmware/config.txt and find the line with:
 
