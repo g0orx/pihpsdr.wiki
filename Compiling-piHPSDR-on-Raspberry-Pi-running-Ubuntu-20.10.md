@@ -1,3 +1,5 @@
+It is recommended to use a 4GB or 8GB version of the Raspberry Pi 4 when runnung Ubuntu 20.10 64 bit.
+
 # Install System Reuqirements
 
 <pre>sudo apt install -y build-essential git</pre>
