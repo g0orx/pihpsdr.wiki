@@ -1,4 +1,4 @@
-Welcome to the piHPSDR wiki!
+# Welcome to the piHPSDR wiki!
 
 The latest code uses libgpiod rather the libwiringpi as libwiringpi is no longer being supported.  Please note that the GPIO numbering is now using the Broadcom numbers.
 
