@@ -1,5 +1,7 @@
 Welcome to the piHPSDR wiki!
 
+The latest code uses libgpiod rather the libwiringpi as libwiringpi is no longer being supported.  Please note that the GPIO numbering is now using the Broadcom numbers.
+
 [Compiling piHPSDR on a Raspberry Pi running Raspberry Pi OS](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-Raspberry-Pi-running-Raspberry-Pi-OS)
 
 [Compiling piHPSDR on a Raspberry Pi running Ubuntu 20.10](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-Raspberry-Pi-running-Ubuntu-20.10)
