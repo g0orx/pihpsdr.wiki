@@ -10,8 +10,8 @@
 
 The GPIO devices are installed with root ownership. To be able to run as a user we create a '''gpio''' group that we can be a member of and also create a udev rule to create the gpio devices with a group id of '''gpio''' and set the permissions to read/write for the owner and group.
 
-<pre>sudo addgroup --system gpio</pre>
-<pre>sudo adduser $USER gpio</pre>
+<pre>sudo addgroup --system gpio
+sudo adduser $USER gpio</pre>
 
 # Set gpio ownership and permissions on bootup
 
