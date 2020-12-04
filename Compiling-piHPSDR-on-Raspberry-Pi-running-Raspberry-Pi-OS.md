@@ -1,0 +1,44 @@
+# Install pre-requisites
+
+> sudo apt install -y libfftw3-dev libgtk-3-dev libasound2-dev libusb-1.0-0-dev libgpiod-dev libi2c-dev
+
+# Clone WDSP and pihpsdr from github
+
+I would recommend creating a directory github to download the source into:
+
+<pre>mkdir github
+cd github</pre>
+
+<pre>git clone https://github.com/g0orx/wdsp.git
+git clone https://github.com/g0orx/pihpsdr.git</pre>
+
+# Compile and install WDSP
+
+<pre>
+cd ~/github/wdsp
+make clean
+make -j4
+sudo make install
+cp libwdsp.so ~/github/pihpsdr/release/pihpsdr
+</pre>
+
+# Compile pihpsdr
+
+<pre>
+cd ~/github/pihpsdr
+make clean
+make -j4
+make release
+</pre>
+
+# Install pihpsdr
+
+<pre>
+cd ~
+tar xvf ~/github/pihpsdr/release/pihpsdr.tar
+cd pihpsdr
+sh ./install.sh
+</pre>
+
+
+
