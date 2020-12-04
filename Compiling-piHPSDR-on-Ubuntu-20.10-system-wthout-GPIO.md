@@ -60,6 +60,6 @@ tar xvf ~/github/pihpsdr/release/pihpsdr.tar
 cd pihpsdr
 sh ./install.sh</pre>
 
-
+To enable the Desktop short cut, Right mouse click on the icon created on the Desktop and select Allow Launching.
 
 
