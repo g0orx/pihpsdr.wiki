@@ -1,3 +1,5 @@
+It is recommended to use either 2GB, 4GB or 8 GB version of the Raspberry Pi 4 to run the Raspberry Pi OS.
+
 # Install pre-requisites
 
 > sudo apt install -y libfftw3-dev libgtk-3-dev libasound2-dev libusb-1.0-0-dev libgpiod-dev libi2c-dev
