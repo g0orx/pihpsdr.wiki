@@ -1,3 +1,3 @@
 Welcome to the piHPSDR wiki!
 
-![piHPSDR](https://github.com/g0orx/pihpsdr/blob/master/images/pihpsdr.png)
+[Compiling pihpsdr on a Raspberry Pi running Raspberry Pi OS](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-Raspberry-Pi-running-Raspberry-Pi-OS)
