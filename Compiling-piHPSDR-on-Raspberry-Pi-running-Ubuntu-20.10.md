@@ -42,6 +42,30 @@ Download the source:
 
 <pre>git clone https://github.com/g0orx/pihpsdr.git</pre>
 
+# Compile WDSP
+
+<pre>cd ~/github/wdsp</pre>
+<pre>make clean</pre>
+<pre>make -j4</pre>
+<pre>sudo make install</pre>
+
+Copy libwdsp.so to the pihpsdr install directory:
+
+<pre>cp libwdsp.so ~/github/pihpsdr/release/pihpsdr</pre>
+
+# Compile pihpsdr
+
+<pre>cd ~/github/pihpsdr</pre>
+<pre>make clean</pre>
+<pre>make -j4</pre>
+<pre>make release</pre>
+
+# Install pihpsdr
+
+<pre>cd ~</pre>
+<pre>tar xvf ~/github/pihpsdr/release/pihpsdr.tar</pre>
+<pre>cd pihpsdr</pre>
+<pre>sh ./install.sh</pre>
 
 
 
