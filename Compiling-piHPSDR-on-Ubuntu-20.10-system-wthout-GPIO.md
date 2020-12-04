@@ -32,7 +32,7 @@ Copy libwdsp.so to the pihpsdr install directory:
 
 # Edit the Makefile to comment out the GPIO option.
 
-<pre>cd ~/github/pihpsdr
+<pre>cd ~/github/pihpsdr</pre>
 
 Using your favourite text editor editor
 
