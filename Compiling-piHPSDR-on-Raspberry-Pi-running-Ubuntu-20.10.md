@@ -33,21 +33,20 @@ and change to:
 
 I would recommend creating a directory '''github''' to download the source into:
 
-<pre>mkdir github</pre>
-<pre>cd github</pre>
+<pre>mkdir github
+cd github</pre>
 
 Download the source:
 
-<pre>git clone https://github.com/g0orx/wdsp.git</pre>
-
-<pre>git clone https://github.com/g0orx/pihpsdr.git</pre>
+<pre>git clone https://github.com/g0orx/wdsp.git
+git clone https://github.com/g0orx/pihpsdr.git</pre>
 
 # Compile WDSP
 
-<pre>cd ~/github/wdsp</pre>
-<pre>make clean</pre>
-<pre>make -j4</pre>
-<pre>sudo make install</pre>
+<pre>cd ~/github/wdsp
+make clean
+make -j4
+sudo make install</pre>
 
 Copy libwdsp.so to the pihpsdr install directory:
 
@@ -55,17 +54,17 @@ Copy libwdsp.so to the pihpsdr install directory:
 
 # Compile pihpsdr
 
-<pre>cd ~/github/pihpsdr</pre>
-<pre>make clean</pre>
-<pre>make -j4</pre>
-<pre>make release</pre>
+<pre>cd ~/github/pihpsdr
+make clean
+make -j4
+make release</pre>
 
 # Install pihpsdr
 
-<pre>cd ~</pre>
-<pre>tar xvf ~/github/pihpsdr/release/pihpsdr.tar</pre>
-<pre>cd pihpsdr</pre>
-<pre>sh ./install.sh</pre>
+<pre>cd ~
+tar xvf ~/github/pihpsdr/release/pihpsdr.tar
+cd pihpsdr
+sh ./install.sh</pre>
 
 
 
