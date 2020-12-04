@@ -34,7 +34,7 @@ Copy libwdsp.so to the pihpsdr install directory:
 
 <pre>cd ~/github/pihpsdr</pre>
 
-Using your favourite text editor editor
+Using your favourite text editor load Makefile.
 
 Find the line with:
 
