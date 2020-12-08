@@ -4,7 +4,7 @@
 
 # Install pihpsdr pre-requisites
 
-<pre>sudo apt install -y libfftw3-dev libgtk-3-dev libasound2-dev libusb-1.0-0-dev libgpiod-dev libi2c-dev</pre>
+<pre>sudo apt install -y libfftw3-dev libgtk-3-dev libasound2-dev libusb-1.0-0-dev</pre>
 
 # Fetch WDSP and piHPSDR source code from github
 
