@@ -6,7 +6,7 @@ It is recommended to use a 4GB or 8GB version of the Raspberry Pi 4 when runnung
 
 # Install pihpsdr pre-requisites
 
-<pre>sudo apt install -y libfftw3-dev libgtk-3-dev libasound2-dev libusb-1.0-0-dev libgpiod-dev libi2c-dev</pre>
+<pre>sudo apt install -y libfftw3-dev libgtk-3-dev libpulse-dev libpulse-mainloop-glib0 libusb-1.0-0-dev libgpiod-dev libi2c-dev</pre>
 
 # Setup gpio group
 
