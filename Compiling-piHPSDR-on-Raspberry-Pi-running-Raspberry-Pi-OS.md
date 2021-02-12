@@ -2,7 +2,7 @@ It is recommended to use either 2GB, 4GB or 8 GB version of the Raspberry Pi 4 t
 
 # Install pre-requisites
 
-> sudo apt install -y libfftw3-dev libgtk-3-dev libpulse-dev libpulse-mainloop-glib0 libusb-1.0-0-dev libgpiod-dev libi2c-dev
+> sudo apt install -y libfftw3-dev libgtk-3-dev libpulse-dev libpulse-mainloop-glib0 libasound2-dev libusb-1.0-0-dev libgpiod-dev libi2c-dev
 
 # Clone WDSP and pihpsdr from github
 
