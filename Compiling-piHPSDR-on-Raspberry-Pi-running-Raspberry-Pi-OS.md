@@ -46,6 +46,8 @@ sh ./install.sh
 
 The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
+If you get a dialog box asking what to do with the text file startup script, Click on the File Manager icon on the top of the screen, select Edit->Preferences and check the line that contains "Don't ask options on launch executable file".
+
 The first time pihpsdr is run it will create the FFTW3 wisdom file, which will take a couple of minutes.
 
 
