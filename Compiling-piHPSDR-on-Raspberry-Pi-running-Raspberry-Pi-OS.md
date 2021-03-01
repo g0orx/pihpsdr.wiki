@@ -46,4 +46,6 @@ sh ./install.sh
 
 The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
+The first time pihpsdr is run it will create the FFTW3 wisdom file, which will take a couple of minutes.
+
 
