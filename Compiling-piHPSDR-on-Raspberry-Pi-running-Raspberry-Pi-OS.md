@@ -42,5 +42,8 @@ cd pihpsdr
 sh ./install.sh
 </pre>
 
+# Running pihpsdr
+
+The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
 
