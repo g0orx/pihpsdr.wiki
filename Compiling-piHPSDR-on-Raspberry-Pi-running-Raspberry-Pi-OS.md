@@ -46,6 +46,13 @@ sh ./install.sh
 
 The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
+There is still a bug setting Pull up resistors on the GPIO lines. To resolve this problem add the following to the end of the /boot/config.txt and the reboot the RPi:
+
+<pre>[all]
+# setup GPIO for piHPSDR Controller 2
+gpio=4-13,16-27=ip,pu
+</pre>
+
 If you get a dialog box asking what to do with the text file startup script, Click on the File Manager icon on the top of the screen, select Edit->Preferences and check the line that contains "Don't ask options on launch executable file".
 
 The first time pihpsdr is run it will create the FFTW3 wisdom file, which will take a couple of minutes.
