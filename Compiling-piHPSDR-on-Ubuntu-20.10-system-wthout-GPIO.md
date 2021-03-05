@@ -1,4 +1,4 @@
-# Install System Reuqirements
+# Install System Requirements
 
 <pre>sudo apt install -y build-essential git</pre>
 
