@@ -9,3 +9,5 @@ Please install the latest version of the Raspberry Pi OS or Ubuntu 2.10.
 [Compiling piHPSDR on a Raspberry Pi running Ubuntu 20.10](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-Raspberry-Pi-running-Ubuntu-20.10)
 
 [Compiling piHPSDR on a system running Ubuntu 20.10 without GPIO](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-Ubuntu-20.10-system-wthout-GPIO)
+
+[Compiling piHPSDR on an Apple Mac](https://github.com/g0orx/pihpsdr/wiki/Compiling-piHPSDR-on-an-Apple-Mac)
