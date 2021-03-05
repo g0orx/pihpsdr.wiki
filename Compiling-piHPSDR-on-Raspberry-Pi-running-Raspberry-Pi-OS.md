@@ -51,3 +51,23 @@ If you get a dialog box asking what to do with the text file startup script, Cli
 The first time pihpsdr is run it will create the FFTW3 wisdom file, which will take a couple of minutes.
 
 
+# Compiling SoapySDR support
+
+Edit the Makefile and uncomment the line containing:
+
+<pre>#SOAPYSDR_INCLUDE=SOAPYSDR</pre>
+
+change to:
+
+<pre>SOAPYSDR_INCLUDE=SOAPYSDR</pre>
+
+# Install SoapySDR
+
+<pre>sudo apt install libsoapysdr-dev</pre>
+
+# Compile and install piHPSDR
+
+<pre>make clean
+make -j4
+sudo make install</pre>
+
