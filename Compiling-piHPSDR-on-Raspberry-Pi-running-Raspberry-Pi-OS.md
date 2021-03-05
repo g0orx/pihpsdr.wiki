@@ -46,7 +46,9 @@ sh ./install.sh
 
 The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
-There is still a bug setting Pull up resistors on the GPIO lines using the Raspberry pi OS. To resolve this problem add the following to the end of the /boot/config.txt and the reboot the RPi:
+Make sure the only Interfaces enabled in Preferences->Raspberry Pi Configuratiion are SSH and I2C.
+
+There is still a bug setting Pull up resistors on the GPIO lines using the Raspberry pi OS. To resolve this problem add the following to the end of the /boot/config.txt and then reboot the RPi:
 
 <pre>[all]
 # setup GPIO for piHPSDR Controller 2
