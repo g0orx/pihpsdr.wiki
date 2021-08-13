@@ -46,9 +46,9 @@ sh ./install.sh
 
 The install script will add an icon to the desktop which can be double clicked on to start pihpsdr.
 
-Make sure the only Interfaces enabled in Preferences->Raspberry Pi Configuratiion are SSH and I2C.
+Make sure the only Interfaces enabled in Preferences->Raspberry Pi Configuratiion are SSH and also I2C if using Controller 2 (v1 or v2).
 
-There is still a bug setting Pull up resistors on the GPIO lines using the Raspberry pi OS. To resolve this problem add the following to the end of the /boot/config.txt and then reboot the RPi:
+There is still a bug setting Pull up resistors on the GPIO lines using the Raspberry pi OS. To resolve this problem when using a controller 1 or controller 2 add the following to the end of the /boot/config.txt and then reboot the RPi:
 
 <pre>[all]
 # setup GPIO for piHPSDR Controller 2
